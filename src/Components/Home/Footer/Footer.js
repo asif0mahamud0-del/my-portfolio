@@ -8,9 +8,9 @@ const Footer = () => {
             <div className={mode ? 'text-white' : 'text-black'} data-aos="fade-up">
                 <div className='flex items-end my-2'>
                     <span className='text-3xl mr-1'>Portfolio </span>
-                    <span>of Sezan Ahmed</span>
+                    <span>Of Md Asif Ikbal</span>
                 </div>
-                <p className='text-start'>Web Developer<br />Providing reliable Services since 2020</p>
+                <p className='text-start'>Web Developer<br />Providing reliable Services since 2023</p>
             </div>
             <div className={mode ? 'text-white' : 'text-black'}>
                 <span className="footer-title">Social</span>
