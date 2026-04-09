@@ -8,7 +8,7 @@ import 'swiper/css/scrollbar';
 import 'swiper/css/effect-coverflow'
 import { EffectCoverflow } from 'swiper';
 
-import { Navigation, Pagination } from 'swiper';
+import { Navigation } from 'swiper';
 import './swipper.css'
 import { modeContext } from '../../../Context/ModeContext';
 
