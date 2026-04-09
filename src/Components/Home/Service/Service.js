@@ -1,7 +1,7 @@
 import React, { useContext } from 'react';
-import { 
-    FaDatabase, FaDesktop, FaPalette, FaRocket, 
-    FaTools, FaLaptopCode, FaShoppingCart, FaWordpress, FaSearch 
+import {
+    FaDesktop, FaPalette, FaRocket,
+    FaTools, FaLaptopCode, FaShoppingCart, FaWordpress, FaSearch
 } from 'react-icons/fa';
 import { SiShopify } from 'react-icons/si'; // Better icon for Shopify
 import { modeContext } from '../../../Context/ModeContext';

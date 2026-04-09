@@ -26,6 +26,7 @@ const Header = () => {
             tick()
         }, delta);
         return () => { clearInterval(ticker) };
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [text])
 
     const tick = () => {
@@ -79,10 +80,10 @@ const Header = () => {
                             <h1 data-aos={mode ? '' : "fade-up"} className={mode ? 'text-3xl text-white font-extrabold' : 'text-3xl font-extrabold'}>ASIF <span className={mode ? 'text' : 'text-accent'}>IKBAL</span></h1>
                             <p className={mode ? 'text font-semibold' : 'text-accent font-semibold'}>I'm a <span>{text}</span> </p>
                             <div data-aos={mode ? '' : "zoom-in"} className='my-4 flex justify-center'>
-                                <a href='https://www.linkedin.com/in/md-asif-ikbal-113982288/' target={'_blank'} className={mode ? "btn btn-sm btn-circle bg-neutral shadow-xl border-0 mx-1" : "btn btn-sm btn-circle bg-white shadow-lg border-0 mx-1 hover:bg-base-200"}>
+                                <a href='https://www.linkedin.com/in/md-asif-ikbal-113982288/' target={'_blank'} rel="noreferrer" className={mode ? "btn btn-sm btn-circle bg-neutral shadow-xl border-0 mx-1" : "btn btn-sm btn-circle bg-white shadow-lg border-0 mx-1 hover:bg-base-200"}>
                                     <FaLinkedinIn className='text-blue-600'></FaLinkedinIn>
                                 </a>
-                                <a href='https://github.com/Asifmahmud0' target={'_blank'} className={mode ? "btn btn-sm btn-circle bg-neutral shadow-lg border-0 mx-1" : "btn btn-sm btn-circle bg-white shadow-lg border-0 mx-1 hover:bg-base-200"}>
+                                <a href='https://github.com/Asifmahmud0' target={'_blank'} rel="noreferrer" className={mode ? "btn btn-sm btn-circle bg-neutral shadow-lg border-0 mx-1" : "btn btn-sm btn-circle bg-white shadow-lg border-0 mx-1 hover:bg-base-200"}>
                                     <GoMarkGithub className='text-accent'></GoMarkGithub>
                                 </a>
                                 <a href='#contact' className={mode ? "btn btn-sm btn-circle bg-neutral shadow-lg border-0 mx-1" : "btn btn-sm btn-circle bg-white shadow-lg border-0 mx-1 hover:bg-base-200"}>
